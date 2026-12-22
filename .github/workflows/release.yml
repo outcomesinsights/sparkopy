@@ -22,7 +22,7 @@ jobs:
           just-version: "1"
       # zig and cargo-zigbuild, pinned in mise.toml, link the static musl binaries for both
       # architectures. No tool cache in a release job.
-      - uses: jdx/mise-action@138657d3802327733c2c415677eb495ff96a46ca # v5.6.0
+      - uses: jdx/mise-action@ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd # v5.6.1
         with:
           install_args: zig aqua:rust-cross/cargo-zigbuild
           cache: false
